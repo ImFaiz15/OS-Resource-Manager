@@ -1,0 +1,12 @@
+01_setup|Environment and project layout|python3 --version; ls -C -T 0 -w 90; ls -C -T 0 -w 90 --ignore=__pycache__ osrm data scripts tests
+02_menu|Main menu|printf '0\n' | python3 main.py
+03_gantt|CPU scheduling: Gantt charts|python3 main.py schedule | grep -A2 'Gantt chart'
+04_schedule|CPU scheduling: comparison|python3 main.py schedule | tail -n 10
+05_memory|Memory management: comparisons|python3 main.py memory | grep -A8 'comparison:'
+06_deadlock|Deadlock management|python3 main.py deadlock
+07_disk|Disk scheduling|python3 main.py disk
+08_files|File report through Bash|bash scripts/make_test_files.sh /tmp/osrm_test; python3 main.py files -d /tmp/osrm_test
+09_compare|Comparison on common datasets|python3 main.py compare
+10_invalid|Invalid input handling|for f in data/invalid/*.json; do echo "== $f"; python3 main.py all -i "$f"; echo "exit code: $?"; done
+11_tests|Test run|bash scripts/run_tests.sh | tail -n 14
+12_log|Activity log|tail -n 10 logs/activity.log

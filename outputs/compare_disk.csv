@@ -1,0 +1,7 @@
+Algorithm,sample_input,cpu_heavy,light_load
+FCFS,640,595,498
+SSTF,236,270,248
+SCAN,331,290,280
+C-SCAN,382,323,388
+LOOK,299,270,250
+C-LOOK,322,285,322

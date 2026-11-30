@@ -1,0 +1,6 @@
+Algorithm,sample_input,cpu_heavy,light_load
+FCFS,11.4,22.67,1.0
+SJF,8.2,19.33,1.0
+SRTF,6.6,9.33,0.43
+Priority,10.6,20.33,1.0
+RR,14.6,19.17,0.71

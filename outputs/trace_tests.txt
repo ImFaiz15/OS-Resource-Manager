@@ -1,0 +1,52 @@
+test_empty_directory (tests.test_invalid_boundary.BoundaryTests.test_empty_directory) ... ok
+test_exact_fit (tests.test_invalid_boundary.BoundaryTests.test_exact_fit) ... ok
+test_idle_cpu_before_arrival (tests.test_invalid_boundary.BoundaryTests.test_idle_cpu_before_arrival) ... ok
+test_no_disk_requests (tests.test_invalid_boundary.BoundaryTests.test_no_disk_requests) ... ok
+test_one_frame (tests.test_invalid_boundary.BoundaryTests.test_one_frame) ... ok
+test_requests_at_disk_edges (tests.test_invalid_boundary.BoundaryTests.test_requests_at_disk_edges) ... ok
+test_single_process (tests.test_invalid_boundary.BoundaryTests.test_single_process) ... ok
+test_zero_available_resources (tests.test_invalid_boundary.BoundaryTests.test_zero_available_resources) ... ok
+test_bad_files_return_clean_errors (tests.test_invalid_boundary.IntegrationTests.test_bad_files_return_clean_errors) ... ok
+test_compare_datasets (tests.test_invalid_boundary.IntegrationTests.test_compare_datasets) ... ok
+test_file_report_with_spaces_in_name (tests.test_invalid_boundary.IntegrationTests.test_file_report_with_spaces_in_name) ... ok
+test_missing_input_file (tests.test_invalid_boundary.IntegrationTests.test_missing_input_file) ... ok
+test_run_all_writes_outputs (tests.test_invalid_boundary.IntegrationTests.test_run_all_writes_outputs) ... ok
+test_allocation_over_maximum (tests.test_invalid_boundary.InvalidInputTests.test_allocation_over_maximum) ... ok
+test_bad_direction (tests.test_invalid_boundary.InvalidInputTests.test_bad_direction) ... ok
+test_boolean_instead_of_number (tests.test_invalid_boundary.InvalidInputTests.test_boolean_instead_of_number) ... ok
+test_duplicate_pid (tests.test_invalid_boundary.InvalidInputTests.test_duplicate_pid) ... ok
+test_empty_process_list (tests.test_invalid_boundary.InvalidInputTests.test_empty_process_list) ... ok
+test_empty_reference_string (tests.test_invalid_boundary.InvalidInputTests.test_empty_reference_string) ... ok
+test_head_outside_disk (tests.test_invalid_boundary.InvalidInputTests.test_head_outside_disk) ... ok
+test_matrix_shape_mismatch (tests.test_invalid_boundary.InvalidInputTests.test_matrix_shape_mismatch) ... ok
+test_missing_directory (tests.test_invalid_boundary.InvalidInputTests.test_missing_directory) ... ok
+test_negative_block (tests.test_invalid_boundary.InvalidInputTests.test_negative_block) ... ok
+test_negative_burst (tests.test_invalid_boundary.InvalidInputTests.test_negative_burst) ... ok
+test_text_instead_of_number (tests.test_invalid_boundary.InvalidInputTests.test_text_instead_of_number) ... ok
+test_total_burst_limit (tests.test_invalid_boundary.InvalidInputTests.test_total_burst_limit) ... ok
+test_unknown_process_request (tests.test_invalid_boundary.InvalidInputTests.test_unknown_process_request) ... ok
+test_zero_burst (tests.test_invalid_boundary.InvalidInputTests.test_zero_burst) ... ok
+test_zero_frames (tests.test_invalid_boundary.InvalidInputTests.test_zero_frames) ... ok
+test_zero_quantum (tests.test_invalid_boundary.InvalidInputTests.test_zero_quantum) ... ok
+test_deadlock_detected (tests.test_valid.DeadlockTests.test_deadlock_detected) ... ok
+test_no_deadlock (tests.test_valid.DeadlockTests.test_no_deadlock) ... ok
+test_request_granted_and_denied (tests.test_valid.DeadlockTests.test_request_granted_and_denied) ... ok
+test_safe_sequence (tests.test_valid.DeadlockTests.test_safe_sequence) ... ok
+test_down_direction (tests.test_valid.DiskTests.test_down_direction) ... ok
+test_every_request_is_served (tests.test_valid.DiskTests.test_every_request_is_served) ... ok
+test_textbook_totals (tests.test_valid.DiskTests.test_textbook_totals) ... ok
+test_belady_anomaly_fifo (tests.test_valid.MemoryTests.test_belady_anomaly_fifo) ... ok
+test_fit_strategies (tests.test_valid.MemoryTests.test_fit_strategies) ... ok
+test_optimal_is_never_worse (tests.test_valid.MemoryTests.test_optimal_is_never_worse) ... ok
+test_page_faults (tests.test_valid.MemoryTests.test_page_faults) ... ok
+test_fcfs (tests.test_valid.SchedulingTests.test_fcfs) ... ok
+test_priority (tests.test_valid.SchedulingTests.test_priority) ... ok
+test_random_invariants (tests.test_valid.SchedulingTests.test_random_invariants) ... ok
+test_round_robin (tests.test_valid.SchedulingTests.test_round_robin) ... ok
+test_sjf (tests.test_valid.SchedulingTests.test_sjf) ... ok
+test_srtf (tests.test_valid.SchedulingTests.test_srtf) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 1.477s
+
+OK

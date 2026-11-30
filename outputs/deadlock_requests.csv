@@ -1,0 +1,6 @@
+Process,Request,Decision,Reason
+P1,1 0 2,GRANTED,system stays in a safe state
+P4,3 3 0,DENIED,granting would leave an unsafe state
+P0,0 2 0,GRANTED,system stays in a safe state
+P0,3 3 2,DENIED,granting would leave an unsafe state
+P1,2 0 0,DENIED,request exceeds the declared maximum need

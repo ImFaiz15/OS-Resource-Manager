@@ -1,0 +1,4 @@
+Algorithm,sample_input,cpu_heavy,light_load
+FIFO,15,9,8
+LRU,12,10,8
+Optimal,9,7,7

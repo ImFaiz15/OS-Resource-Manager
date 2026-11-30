@@ -1,0 +1,252 @@
+{
+  "scheduling": {
+    "quantum": 4,
+    "processes": [
+      {
+        "pid": "P1",
+        "arrival": 0,
+        "burst": 20,
+        "priority": 2
+      },
+      {
+        "pid": "P2",
+        "arrival": 1,
+        "burst": 3,
+        "priority": 1
+      },
+      {
+        "pid": "P3",
+        "arrival": 2,
+        "burst": 3,
+        "priority": 3
+      },
+      {
+        "pid": "P4",
+        "arrival": 3,
+        "burst": 15,
+        "priority": 4
+      },
+      {
+        "pid": "P5",
+        "arrival": 5,
+        "burst": 2,
+        "priority": 2
+      },
+      {
+        "pid": "P6",
+        "arrival": 6,
+        "burst": 10,
+        "priority": 5
+      }
+    ]
+  },
+  "memory": {
+    "blocks": [
+      400,
+      250,
+      700,
+      150
+    ],
+    "requests": [
+      300,
+      200,
+      500,
+      150,
+      100
+    ],
+    "reference": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      5,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "frames": 3
+  },
+  "deadlock": {
+    "available": [
+      3,
+      3,
+      2
+    ],
+    "maximum": [
+      [
+        7,
+        5,
+        3
+      ],
+      [
+        3,
+        2,
+        2
+      ],
+      [
+        9,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        3
+      ]
+    ],
+    "allocation": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "requests_to_test": [
+      {
+        "process": 1,
+        "request": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "process": 4,
+        "request": [
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "process": 0,
+        "request": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "process": 0,
+        "request": [
+          3,
+          3,
+          2
+        ]
+      },
+      {
+        "process": 1,
+        "request": [
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "detection": {
+      "available": [
+        0,
+        0,
+        0
+      ],
+      "allocation": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "requests": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "storage": {
+    "requests": [
+      10,
+      12,
+      15,
+      180,
+      185,
+      190,
+      20,
+      175
+    ],
+    "head": 100,
+    "disk_size": 200,
+    "direction": "down"
+  }
+}

@@ -1,0 +1,4 @@
+Policy,Faults,Hits,Hit ratio %
+FIFO,15,5,25.0
+LRU,12,8,40.0
+Optimal,9,11,55.0
